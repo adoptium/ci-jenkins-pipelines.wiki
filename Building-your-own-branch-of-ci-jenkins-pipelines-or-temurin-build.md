@@ -5,7 +5,7 @@ Some things to "note" is as follows:
 * The "adoptDefaultsJson" are the "Adopt" defaults for various parameters, and is relevant when "useAdoptBashScripts" is set to true.
 * The downstream build jobs now get passed the "USER_REMOTE_CONFIGS" (if useAdoptBashScripts==false, constructed from the defaultsJson pipeline branch & url), DEFAULTS_JSON and ADOPT_DEFAULTS_JSON from the openjdkNN-pipeline job.
 
-To build using your own branch of temurin-build or ci-jenkins-pielines:
+To build using your own branch of temurin-build or ci-jenkins-pipelines:
 1. Select the [https://ci.adoptopenjdk.net/job/build-scripts/openjdkNN-pipeline](https://ci.adoptopenjdk.net/job/build-scripts/) and select "Build with parameters"
 2. Set "useAdoptBashScripts" to false
 3. Within "defaultsJson" "repository" section, change the values of "build_branch" and "build_url" to be your fork and branch of temurin-build.
