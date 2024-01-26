@@ -12,5 +12,6 @@ To build using your own branch of temurin-build or ci-jenkins-pipelines:
 2. Set "useAdoptBashScripts" to false
 3. Within "defaultsJson" "repository" section, change the values of "build_branch" and "build_url" to be your fork and branch of temurin-build.
 4. Within "defaultsJson" "repository" section, change the values of "pipeline_branch" and "pipeline_url" to be your fork and branch of ci-jenkins-pipelines.
-5. "Build"
+5. Make sure that BUILD_REF is an empty string (If you've click 'rebuild' on a reproduce comparison job it'll have something diferent which will override the repository you specify). You may also want to set `ENABLE_REPRODUCIBLE_COMPARE` is set to false to stop it running two builds
+6. "Build"
 
