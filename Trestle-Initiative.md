@@ -13,6 +13,11 @@ Run weekly vanilla builds of OpenJDK which include release/fastdebug/slowdebug b
 
 The second aspect is that we will trial a service where OpenJDK developers working for Adoptium Working Group member companies will be given controlled access to Adoptium infrastructure for build and testing. This will allow developers to run a deeper set of tests against their feature branches across a broad set of platforms before they submit a PR to an OpenJDK repository (where PR tests only run Tier 1 tests on a limited set of platforms).
 
+### Pipeline Usage
+
+### Constraints
+
+
 
 
 
