@@ -7,6 +7,8 @@ Some things to "note" is as follows:
 
 **Note: If you are changing ci-jenkins-pipelines in an area that affects the top level openjdkNN-pipeline script (pipelines/build/common/build_base_file.groovy), you will likely need to update the Jenkins openjdkNN-pipeline job SCM to point directly at your repo and branch, as at that level it is not always possible to dynamically load everything.**
 
+**Important Note: With useAdoptBashScripts==false, the Windows and Mac "Signing" logic is not invoked for jdk11u+.
+
 To build using your own branch of temurin-build or ci-jenkins-pipelines:
 1. Select the [https://ci.adoptopenjdk.net/job/build-scripts/openjdkNN-pipeline](https://ci.adoptopenjdk.net/job/build-scripts/) and select "Build with parameters"
 2. Set "useAdoptBashScripts" to false
